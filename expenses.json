@@ -1,0 +1,37 @@
+[
+    {
+        "expense_id": "1",
+        "expense_name": "Pizza",
+        "category": "Food",
+        "amount": 480.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "2",
+        "expense_name": "Movieticket",
+        "category": "Entertainment",
+        "amount": 350.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "3",
+        "expense_name": "Dresses",
+        "category": "Shopping",
+        "amount": 15000.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "4",
+        "expense_name": "Travel",
+        "category": "Transportation",
+        "amount": 20000.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "5",
+        "expense_name": "Books",
+        "category": "Education",
+        "amount": 600.0,
+        "expense_date": "31-12-2026"
+    }
+]
